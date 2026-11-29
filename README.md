@@ -1,13 +1,13 @@
 
 <div align="center">
 
-# 👋 Hey, I'm Zylioth!
+# 👋 Hey, I'm Amir Sabrin!
 
 ### Computing & Technology | Brunei 🇧🇳
 
 *Building things with code, data, and a little curiosity.*
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Coming_Soon-38CBB8?style=for-the-badge&logo=googlechrome&logoColor=white)](#)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Coming_Soon-38CBB8?style=for-the-badge&logo=googlechrome&logoColor=white)]([#](https://amirsabrin.dev))
 [![GitHub](https://img.shields.io/badge/GitHub-Zylioth-233538?style=for-the-badge&logo=github)](https://github.com/Zylioth)
 
 </div>
