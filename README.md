@@ -160,8 +160,8 @@ A centralised platform to discover esports tournaments and gaming news in Brunei
 <div align="center">
  
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Zylioth&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=38CBB8&icon_color=38CBB8" />
-  <img alt="GitHub stats" height="165" src="https://github-readme-stats.vercel.app/api?username=Zylioth&show_icons=true&theme=default&hide_border=true&title_color=1f8f82&icon_color=1f8f82" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Zylioth&custom_title=GitHub%20Stats&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=38CBB8&icon_color=38CBB8" />
+  <img alt="GitHub stats" height="165" src="https://github-readme-stats.vercel.app/api?username=Zylioth&custom_title=GitHub%20Stats&show_icons=true&theme=default&hide_border=true&title_color=1f8f82&icon_color=1f8f82" />
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Zylioth&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=38CBB8" />
